@@ -26,29 +26,32 @@ Code in a block for a language tab will only appear when that tab is active. To 
 
 For code samples:
 
-```
 
-~~~ shell
-  This is a cURL/shell code example, only shown when the cURL tab is active!
-~~~
+<pre>
+<code>
+  ~~~ shell
+    This is a cURL/shell code example, only shown when the cURL tab is active!
+  ~~~
 
-~~~ javascript
-  This is a Javascript code example, only shown when the Javascript tab is active!
-~~~
+  ~~~ javascript
+    This is a Javascript code example, only shown when the Javascript tab is active!
+  ~~~
 
-~~~ nodejs
-  This is a Node.js code example, only shown when the Node.js tab is active!
-~~~
+  ~~~ nodejs
+    This is a Node.js code example, only shown when the Node.js tab is active!
+  ~~~
 
-~~~ shell-always
-  This is a shell examples, shown regardless of what tab is active.
-~~~
-        
-~~~ json
-  JSON code examples, always shown since their is no JSON language tab.
-~~~
+  ~~~ shell-always
+    This is a shell examples, shown regardless of what tab is active.
+  ~~~
+          
+  ~~~ json
+    JSON code examples, always shown since their is no JSON language tab.
+  ~~~
+</code>
+</pre>
 
-```
+
 
 Code samples will appear in the dark area to the right of the main text. When possible position code samples right under headers in a markdown file.
 
