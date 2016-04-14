@@ -51,10 +51,21 @@ For code samples:
 </code>
 </pre>
 
-
-
 Code samples will appear in the dark area to the right of the main text. When possible position code samples right under headers in a markdown file.
 
+### Language Specific Content
+
+To create content sections(non-code example), you can do this by wrapping the content in a `div` with the class `lang-content`. Then add the language names to the div that you want to the content to be active for.
+
+```
+  <div class="lang-content javascript nodejs">
+     This content only shows up when the `javascript` or `nodejs` tab is active.
+  <div>
+
+  <div class="lang-content shell">
+     This content only shows up when the `shell` tab is active.
+  <div>
+```
 ### Code Annotations
 
 For code annotations:
