@@ -1,4 +1,4 @@
-This is a reference for the Markdown syntax used in Slate.
+This is a reference for the Markdown syntax used in the Stamplay documentation. Stamplay uses [Kramdown](http://kramdown.gettalong.org/syntax.html), a markdown engine with some extended functionality.
 
 ### Headers
 
@@ -20,21 +20,37 @@ Make sure the lines above and below your paragraph are empty.
 
 ### Code Samples
 
+Code samples are an integral part of our documentation, on the top right, you'll see language tabs, which render an example in a specific language. Stamplay's documentation has 3 language example tabs: cURL(shell), JavaScript, and Node.js.
+
+Code in a block for a language tab will only appear when that tab is active. To make an example that is always show, append `-always` to the language name. Like `shell-always` or `javascript-always`. Language's with no tab, are always shown as well, like `json` in the example below.
+
 For code samples:
 
 ```
-	~~~ shell
-	  This is some shell code!
-	~~~
 
-	~~~ javascript
-	  This is some Javascript code!
-	~~~
+~~~ shell
+  This is a cURL/shell code example, only shown when the cURL tab is active!
+~~~
+
+~~~ javascript
+  This is a Javascript code example, only shown when the Javascript tab is active!
+~~~
+
+~~~ nodejs
+  This is a Node.js code example, only shown when the Node.js tab is active!
+~~~
+
+~~~ shell-always
+  This is a shell examples, shown regardless of what tab is active.
+~~~
+        
+~~~ json
+  JSON code examples, always shown since their is no JSON language tab.
+~~~
+
 ```
 
-Code samples will appear in the dark area to the right of the main text. We recommend positioning code samples right under headers in your markdown file.
-
-For the full list of supported languages, see [rouge](http://rouge.jayferd.us/demo).
+Code samples will appear in the dark area to the right of the main text. When possible position code samples right under headers in a markdown file.
 
 ### Code Annotations
 
@@ -45,8 +61,6 @@ For code annotations:
 Code annotations are essentially the same thing as paragraphs, but they'll appear in the area to the right along with your code samples.
 
 ### Tables
-
-Slate uses PHP Markdown Extra style tables:
 
 ```markdown
 Table Header 1 | Table Header 2 | Table Header 3
